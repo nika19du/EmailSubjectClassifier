@@ -3,6 +3,7 @@
 A simple machine learning console application built with **ML.NET** that predicts which department an email subject belongs to based on its text.
 
 <img width="731" height="345" alt="image" src="https://github.com/user-attachments/assets/569f9fb9-a779-4882-a0e0-8de8d29e1d0f" />
+refetence:https://learn.microsoft.com/en-us/dotnet/machine-learning/tutorials/github-issue-classification
 
 The model classifies email subjects into departments such as:
 
